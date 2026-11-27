@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/jimeh/hucode/releases/download/v0.0.102/hucode-darwin-arm64.zip",
+  "name": "0.0.102",
+  "notes": "28cef24d95def202de9d343668d327e49bdcd023",
+  "pub_date": "2026-11-27T19:39:50Z",
+  "version": "28cef24d95def202de9d343668d327e49bdcd023",
+  "productVersion": "1.148.0",
+  "hucodeVersion": "0.0.102",
+  "timestamp": 1795808390000,
+  "sha256hash": "ae19f30fbc4f9941e24e25f802fea176c15904d7794693fd28ef10fd03ef6b59"
+}

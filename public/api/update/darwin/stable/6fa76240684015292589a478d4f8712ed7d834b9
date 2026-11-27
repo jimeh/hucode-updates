@@ -1,11 +1,11 @@
 {
-  "url": "https://github.com/jimeh/hucode/releases/download/v0.0.101/hucode-darwin-x64.zip",
-  "name": "0.0.101",
-  "notes": "63f74782aed908ea62ca205143fa943333d35461",
-  "pub_date": "2026-11-20T12:19:27Z",
-  "version": "63f74782aed908ea62ca205143fa943333d35461",
-  "productVersion": "1.147.0",
-  "hucodeVersion": "0.0.101",
-  "timestamp": 1795177167000,
-  "sha256hash": "3d7df5606e1c4aade89e359e3aa89f5bf7e9df2c6f8fa6f013e5f02ee0d15ec8"
+  "url": "https://github.com/jimeh/hucode/releases/download/v0.0.102/hucode-darwin-x64.zip",
+  "name": "0.0.102",
+  "notes": "28cef24d95def202de9d343668d327e49bdcd023",
+  "pub_date": "2026-11-27T19:39:50Z",
+  "version": "28cef24d95def202de9d343668d327e49bdcd023",
+  "productVersion": "1.148.0",
+  "hucodeVersion": "0.0.102",
+  "timestamp": 1795808390000,
+  "sha256hash": "6416fc55d1cf3f723e49a05f2e441ae97b663caf8420b2c31ddaf394a49d28cc"
 }
