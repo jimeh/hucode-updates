@@ -1,11 +1,11 @@
 {
-  "url": "https://github.com/jimeh/hucode/releases/tag/v0.0.105",
-  "name": "0.0.105",
-  "notes": "aa999dd63e2664a1e08d99310e6cfec4b6e3b171",
-  "pub_date": "2026-12-14T15:53:01Z",
-  "version": "aa999dd63e2664a1e08d99310e6cfec4b6e3b171",
+  "url": "https://github.com/jimeh/hucode/releases/tag/v0.0.106",
+  "name": "0.0.106",
+  "notes": "90776577523d301b5146db6f1050dad0ff3a5064",
+  "pub_date": "2026-12-15T21:27:05Z",
+  "version": "90776577523d301b5146db6f1050dad0ff3a5064",
   "productVersion": "1.150.0",
-  "hucodeVersion": "0.0.105",
-  "timestamp": 1797263581000,
-  "sha256hash": "b1d450c8f5b838ce63821c54b2a1317c169d4218ab8a9adbc59d28877f90dd47"
+  "hucodeVersion": "0.0.106",
+  "timestamp": 1797370025000,
+  "sha256hash": "4f6b8a67f76ea0deb3249143f6eb3e433c0388e56a27b17a58bea781bb56db3c"
 }
