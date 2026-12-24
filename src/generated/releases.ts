@@ -5,6 +5,127 @@ export const releases = [
     assets: {
       "darwin-arm64": {
         updateUrl:
+          "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-darwin-arm64.zip",
+        updateSha256:
+          "e5b0373a80f4a13e711889b10fdc4dee320b2ee503b1127c38e2e232a9e1c40e",
+        updateSize: 354631957,
+        downloadUrl:
+          "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-darwin-arm64.dmg",
+        downloadSha256:
+          "9137ec8e9176d60d75603fbd73974f6124cd294c2ad057c9c35562b7e60bb44f",
+        downloadSize: 266897218,
+      },
+      darwin: {
+        updateUrl:
+          "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-darwin-x64.zip",
+        updateSha256:
+          "64ccf8f30081e6bc1698ede775bfcda330ffda2c47c3708634be3402046238c6",
+        updateSize: 374409097,
+        downloadUrl:
+          "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-darwin-x64.dmg",
+        downloadSha256:
+          "3a606e1e9dd87e4b5d1f40624d21227e8f65f86fd361214030704adb03cbeec8",
+        downloadSize: 294398257,
+      },
+      "linux-arm64": {
+        updateUrl: "https://github.com/jimeh/hucode/releases/tag/v0.0.108",
+        updateSha256:
+          "d68e2452a8061298ba8a1116038d6e186fdac24bb0680001cee9c44969979217",
+        updateSize: 358708458,
+      },
+      "linux-x64": {
+        updateUrl: "https://github.com/jimeh/hucode/releases/tag/v0.0.108",
+        updateSha256:
+          "6f856f75d26fedd77b49472df7980ed7c7fe899f1a816e0a4d0bae7a54d9c7ef",
+        updateSize: 359453845,
+      },
+    },
+    cliAssets: {
+      "cli-darwin-arm64": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-darwin-arm64.zip",
+        sha256:
+          "401bbd70c443b7350335c3510c64ed909f0f8cde4155da3ce545aa740a798d6e",
+        size: 5098012,
+      },
+      "cli-darwin-x64": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-darwin-x64.zip",
+        sha256:
+          "82955b242ba78a5d0741e55e97d4c9913d06057aee40353a3aef635949a9c898",
+        size: 5426222,
+      },
+      "cli-linux-arm64": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-linux-arm64.tar.gz",
+        sha256:
+          "477c902178c46a8b4d80de760957dc8ca3776cfb033619d6cb156dfe412ba312",
+        size: 6640932,
+      },
+      "cli-linux-x64": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-linux-x64.tar.gz",
+        sha256:
+          "79d792c16f3cb81ec99d66b3e4dd86e186421366f88dae7fa8f68eb87f4f9f15",
+        size: 6829500,
+      },
+      "cli-win32-arm64": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-win32-arm64.zip",
+        sha256:
+          "a5651784fd9124f41d750abf8ee8b8075f325f365b3e16f733a2e8e3968a44ee",
+        size: 5724274,
+      },
+      "cli-win32-x64": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-win32-x64.zip",
+        sha256:
+          "cd9bad1ef73ddebbe538a48e209d4a75565f7a8d7b6a665d49933b1fd4a72273",
+        size: 6389632,
+      },
+    },
+    commit: "66dafaa7e07201b02266eafa212459aeb9522db8",
+    publishedAt: "2026-12-24T14:24:20Z",
+    serverWebAssets: {
+      "server-darwin-arm64-web": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-server-darwin-arm64-web.zip",
+        sha256:
+          "9fe33656ec6a362d603dbb0428af3978e0a5e7f1b7cfd95fc10648c25ab31bac",
+        size: 239960312,
+      },
+      "server-darwin-web": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-server-darwin-x64-web.zip",
+        sha256:
+          "00a792009bd2b298e242cc78091a04666447f574858c5e6e1689f5f41b770549",
+        size: 255397706,
+      },
+      "server-linux-arm64-web": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-server-linux-arm64-web.zip",
+        sha256:
+          "419ee580715abcf6c163091c40fd71fbffd15cdeddc6aafd74c81fc2f8f6c87a",
+        size: 251892986,
+      },
+      "server-linux-x64-web": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-server-linux-x64-web.zip",
+        sha256:
+          "36448d5aa5c8726c28329dc561cf8c9b599d21223b470b6b27aa198ed98e1aa3",
+        size: 249765244,
+      },
+      "server-win32-arm64-web": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-server-win32-arm64-web.zip",
+        sha256:
+          "d0abcbd3fbfa0e14f751b3e7144c7ad387d2e12a5ceda3a3b9f6e120188c2baf",
+        size: 220882707,
+      },
+      "server-win32-x64-web": {
+        url: "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-server-win32-x64-web.zip",
+        sha256:
+          "e5436cfc04a8bc32920b318f1fa1fb61dfe124494affe40dd760b0650dbe9444",
+        size: 221058923,
+      },
+    },
+    tag: "v0.0.108",
+    version: "0.0.108",
+    vscodeVersion: "1.151.1",
+  },
+  {
+    assets: {
+      "darwin-arm64": {
+        updateUrl:
           "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-darwin-arm64.zip",
         updateSha256:
           "896e02f0e0b106627882993fbbe334cbb563cd1dfbe4937e58b9adaac79abf76",
